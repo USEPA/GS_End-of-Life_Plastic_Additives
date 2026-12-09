@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # GS_End-of-Life_Plastic_Additives
 This repository contains the data supporting the development of a generic analysis of current U.S. End-of-Life (EoL) processing scenarios to track and estimate environmental releases of plastic additives throughout the plastic EoL stage.
 
